@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padel Côtière - Dossier Partenaires 2025/2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            body {
+                background: white;
+                margin: 0;
+                padding: 0;
+            }
+            .page {
+                page-break-after: always;
+                page-break-inside: avoid;
+                box-shadow: none;
+                margin-bottom: 0;
+                height: 297mm;
+                min-height: 297mm;
+                max-height: 297mm;
+            }
+            .page:last-child {
+                page-break-after: auto;
+            }
+            .print-btn {
+                display: none !important;
+                visibility: hidden !important;
+                opacity: 0 !important;
+            }
+            .hero-image, .section-image, .club-card, .pack, .impact-card {
+                break-inside: avoid;
+            }
+            .cover, .contact-section {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: #1a1a1a;
+            line-height: 1.6;
+            background: #f8f9fa;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .page {
+            width: 210mm;
+            height: 297mm;
+            padding: 0;
+            page-break-after: always;
+            position: relative;
+            background: white;
+            box-shadow: none;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        
+        /* Page 1 - Couverture */
+        .cover {
+            position: relative;
+            height: 297mm;
+            display: flex;
+            flex-direction: column;
+            background: transparent;
+            color: white;
+            overflow: hidden;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        
+        .cover-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('images/img1.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 1;
+            z-index: 0;
+        }
+        
+        .cover-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+        
+        .cover-content {
+            position: relative;
+            z-index: 2;
+            padding: 35mm 40mm;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .logo-container {
+            margin-bottom: 40px;
+        }
+        
+        .logo-placeholder {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: white;
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: none;
+            overflow: hidden;
+            margin: 0 auto;
+        }
+        
+        .logo-placeholder img {
+            width: 85%;
+            height: 85%;
+            object-fit: contain;
+            padding: 20px;
+        }
+        
+        .cover h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            font-weight: 900;
+            margin-bottom: 12px;
+            letter-spacing: -1px;
+            line-height: 1.1;
+        }
+        
+        .cover h2 {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            opacity: 0.95;
+            margin-bottom: 25px;
+        }
+        
+        .cover .subtitle {
+            font-size: 22px;
+            font-weight: 400;
+            line-height: 1.5;
+            margin-bottom: 30px;
+            max-width: 550px;
+        }
+        
+        .cover .tagline {
+            font-size: 15px;
+            font-weight: 400;
+            line-height: 1.7;
+            opacity: 0.9;
+            margin-bottom: 40px;
+            max-width: 650px;
+        }
+        
+        .cover .location {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: #fbbf24;
+        }
+        
+        /* Sections générales */
+        .page-content {
+            padding: 20mm 25mm;
+            height: 100%;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            color: #0f172a;
+            font-weight: 900;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            position: relative;
+            padding-bottom: 10px;
+            letter-spacing: -1px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: #3b82f6;
+            border-radius: 2px;
+        }
+        
+        .subsection-title {
+            font-size: 18px;
+            color: #1e3a8a;
+            font-weight: 700;
+            margin-top: 18px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .subsection-title-icon {
+            width: 22px;
+            height: 22px;
+            color: #3b82f6;
+            flex-shrink: 0;
+        }
+        
+        p {
+            margin-bottom: 10px;
+            text-align: justify;
+            font-size: 10.5pt;
+            line-height: 1.6;
+            color: #334155;
+        }
+        
+        .highlight {
+            font-weight: 700;
+            color: #0f172a;
+            font-size: 11.5pt;
+            margin-bottom: 8px;
+        }
+        
+        ul {
+            margin-left: 0;
+            margin-bottom: 15px;
+            list-style: none;
+        }
+        
+        li {
+            margin-bottom: 7px;
+            line-height: 1.6;
+            font-size: 10.5pt;
+            color: #334155;
+            padding-left: 0;
+            position: relative;
+        }
+        
+        li::before {
+            content: '•';
+            color: #3b82f6;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+        
+        .list-icon {
+            position: absolute;
+            left: 0;
+            top: 2px;
+            width: 20px;
+            height: 20px;
+            color: #3b82f6;
+            flex-shrink: 0;
+        }
+        
+        /* Page 2 */
+        .page-2-hero {
+            width: 100%;
+            height: 150px;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: none;
+        }
+        
+        .page-2-hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 30%;
+        }
+        
+        .page-2-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin-top: 15px;
+        }
+        
+        .page-2-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+            border-left: 5px solid #3b82f6;
+            box-shadow: none;
+        }
+        
+        /* Page 3 */
+        .page-content.page-3 {
+            padding: 16mm 25mm;
+        }
+        
+        .club-hero {
+            width: 100%;
+            height: 160px;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 15px;
+            box-shadow: none;
+        }
+        
+        .club-hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+        
+        .club-info {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: none;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .club-header {
+            margin-bottom: 15px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #f1f5f9;
+        }
+        
+        .club-title {
+            font-size: 22px;
+            color: #1e3a8a;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+        
+        .club-subtitle {
+            font-size: 12pt;
+            color: #64748b;
+            font-weight: 500;
+        }
+        
+        .stats-showcase {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin: 15px 0;
+        }
+        
+        .stat-card {
+            background: #1e3a8a;
+            padding: 16px 12px;
+            border-radius: 12px;
+            text-align: center;
+            color: white;
+            box-shadow: none;
+        }
+        
+        .stat-card-number {
+            font-size: 32px;
+            font-weight: 900;
+            margin-bottom: 5px;
+            line-height: 1;
+        }
+        
+        .stat-card-label {
+            font-size: 9pt;
+            opacity: 0.95;
+            font-weight: 500;
+        }
+        
+        .achievements-section {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 2px solid #f1f5f9;
+        }
+        
+        .achievement-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 10px;
+            padding: 12px;
+            background: #f8fafc;
+            border-radius: 10px;
+            border-left: 4px solid #3b82f6;
+        }
+        
+        .achievement-icon {
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+            background: #3b82f6;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .achievement-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: white;
+            fill: none;
+            stroke-width: 2.5;
+        }
+        
+        .achievement-text {
+            flex: 1;
+            font-size: 11pt;
+            line-height: 1.6;
+            color: #334155;
+        }
+        
+        /* Page 4 */
+        .page-content.page-4 {
+            padding: 16mm 25mm 12mm;
+        }
+        
+        .packs-intro {
+            text-align: center;
+            font-size: 11pt;
+            margin-bottom: 15px;
+            color: #64748b;
+            font-weight: 500;
+        }
+        
+        .packs-container {
+            margin-top: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .pack {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 18px;
+            border: 2px solid #e2e8f0;
+            border-left: 5px solid #3b82f6;
+            position: relative;
+            page-break-inside: avoid;
+            box-shadow: none;
+        }
+        
+        .pack-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f1f5f9;
+        }
+        
+        .pack-title {
+            font-size: 20px;
+            color: #0f172a;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        
+        .pack-price {
+            font-size: 17px;
+            color: #f59e0b;
+            font-weight: 800;
+            background: #fef3c7;
+            padding: 4px 12px;
+            border-radius: 8px;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        
+        .pack-subtitle {
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 8px;
+            font-size: 11pt;
+        }
+        
+        .pack ul {
+            margin-top: 5px;
+        }
+        
+        .pack li {
+            font-size: 9.5pt;
+            padding-left: 0;
+            margin-bottom: 5px;
+        }
+        
+        .pack li::before {
+            content: '•';
+            color: #3b82f6;
+            font-weight: 700;
+            margin-right: 6px;
+        }
+        
+        /* Page 5 */
+        .page-5-header {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+            align-items: flex-start;
+        }
+        
+        .page-5-content {
+            flex: 1;
+        }
+        
+        .page-5-image {
+            flex-shrink: 0;
+            width: 260px;
+        }
+        
+        .decorative-image {
+            width: 100%;
+            height: auto;
+            max-height: 280px;
+            border-radius: 12px;
+            box-shadow: none;
+            object-fit: cover;
+            object-position: center;
+        }
+        
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 15px;
+        }
+        
+        .impact-card {
+            background: #ffffff;
+            padding: 18px;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+            text-align: left;
+            transition: all 0.3s ease;
+            page-break-inside: avoid;
+            display: flex;
+            flex-direction: column;
+            box-shadow: none;
+        }
+        
+        .impact-card:hover {
+            border-color: #3b82f6;
+            box-shadow: none;
+        }
+        
+        .impact-icon {
+            width: 44px;
+            height: 44px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f1f5f9;
+            border-radius: 12px;
+        }
+        
+        .impact-icon svg {
+            width: 26px;
+            height: 26px;
+            stroke: #1e3a8a;
+            fill: none;
+            stroke-width: 2;
+        }
+        
+        .impact-title {
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-bottom: 8px;
+            font-size: 13.5pt;
+            letter-spacing: -0.3px;
+        }
+        
+        .impact-card p {
+            text-align: left;
+            margin-bottom: 0;
+            line-height: 1.6;
+            font-size: 10pt;
+        }
+        
+        .contact-section {
+            margin-top: 20px;
+            padding: 20px;
+            background: #1e3a8a;
+            border-radius: 12px;
+            text-align: center;
+            color: white;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+            box-shadow: none;
+        }
+        
+        .contact-title {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: #fbbf24;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+        
+        .contact-title-icon {
+            width: 28px;
+            height: 28px;
+        }
+        
+        .contact-section p {
+            color: rgba(255, 255, 255, 0.95);
+            text-align: center;
+            font-size: 12pt;
+        }
+        
+        .contact-section p strong {
+            color: white;
+            font-size: 13.5pt;
+        }
+        
+        /* Bouton d'impression */
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 12px 24px;
+            background: #1e3a8a;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 700;
+            z-index: 1000;
+            box-shadow: none;
+            transition: all 0.3s ease;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        @media print {
+            .print-btn {
+                display: none !important;
+                visibility: hidden !important;
+                opacity: 0 !important;
+                position: absolute !important;
+                left: -9999px !important;
+            }
+        }
+        
+        .print-btn:hover {
+            background: #3b82f6;
+            transform: translateY(-2px);
+            box-shadow: none;
+        }
+        
+        /* Responsive */
+        @media screen and (max-width: 900px) {
+            .page-2-grid, .stats-showcase, .impact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media screen and (max-width: 768px) {
+            .page {
+                box-shadow: none;
+            }
+            .page-2-hero, .club-hero, .decorative-image {
+                box-shadow: none;
+            }
+            .page-2-card, .club-info, .pack, .impact-card {
+                box-shadow: none !important;
+                border: 1px solid #e2e8f0;
+                background: #ffffff !important;
+            }
+            .stat-card {
+                box-shadow: none !important;
+            }
+            .contact-section {
+                box-shadow: none !important;
+            }
+            .logo-placeholder {
+                box-shadow: none;
+            }
+            .achievement-item {
+                box-shadow: none !important;
+                border: 1px solid #e2e8f0;
+                background: #ffffff !important;
+            }
+            body {
+                background: #ffffff !important;
+            }
+        }
+    </style>
+    <script>
+        function printToPDF() {
+            window.print();
+        }
+    </script>
+</head>
+<body>
+    <button class="print-btn" onclick="printToPDF()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <path d="M6 14h12v8H6z"/>
+        </svg>
+        Exporter en PDF
+    </button>
+    
+    <!-- PAGE 1 : COUVERTURE -->
+    <div class="page cover">
+        <div class="cover-background"></div>
+        <div class="cover-overlay"></div>
+        <div class="cover-content">
+            <div class="logo-container">
+                <div class="logo-placeholder">
+                    <img src="images/logo.png" alt="Logo Padel Côtière">
+                </div>
+            </div>
+            <h1>PADEL CÔTIÈRE</h1>
+            <h2>DOSSIER PARTENAIRES 2025/2026</h2>
+            <div class="subtitle">
+                L'alliance du Tennis et du Padel<br/>
+                au cœur de la Côtière
+            </div>
+            <div class="tagline">
+                Un territoire, trois clubs, une ambition commune :<br/>
+                le sport comme moteur de votre visibilité locale.
+            </div>
+            <div class="location">Neyron • Miribel • Tramoyes</div>
+        </div>
+    </div>
+    
+    <!-- PAGE 2 : NOTRE UNION FAIT VOTRE FORCE -->
+    <div class="page">
+        <div class="page-content">
+            <h1 class="section-title">NOTRE UNION<br/>FAIT VOTRE FORCE</h1>
+            
+            <div class="page-2-hero">
+                <img src="images/img10.jpg" alt="Joueur en action">
+            </div>
+            
+            <div class="page-2-grid">
+                <div class="page-2-card">
+                    <h2 class="subsection-title">
+                        <svg class="subsection-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                        Le mot du collectif
+                    </h2>
+                    <p>
+                        Padel Côtière n'est pas qu'un regroupement sportif, c'est une initiative stratégique. 
+                        En réunissant les clubs de Neyron, Miribel et Tramoyes, nous créons le premier réseau 
+                        <strong>"Raquettes"</strong> du territoire. Pour vous, c'est l'assurance d'une visibilité multipliée 
+                        par trois et d'un ancrage profond dans la vie économique locale.
+                    </p>
+                </div>
+                
+                <div class="page-2-card">
+                    <h2 class="subsection-title">
+                        <svg class="subsection-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        Pourquoi nous rejoindre ?
+                    </h2>
+                    <ul>
+                        <li><strong>Rayonnement :</strong> Touchez un bassin de vie dynamique entre l'Ain et Lyon.</li>
+                        <li><strong>Performance :</strong> Associez votre marque à l'essor fulgurant du Padel et à la tradition du Tennis.</li>
+                        <li><strong>Engagement :</strong> Soutenez un projet structurant qui favorise la santé, la jeunesse et le lien social.</li>
+                        <li><strong>Réseau :</strong> Intégrez un écosystème d'entreprises locales qui partagent vos valeurs.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- PAGE 3 : ZOOM SUR LE MIRIBEL TENNIS CLUB -->
+    <div class="page">
+        <div class="page-content page-3">
+            <h1 class="section-title">ZOOM SUR<br/>LE MIRIBEL TENNIS CLUB</h1>
+            
+            <div class="club-hero">
+                <img src="images/img4.jpg" alt="Miribel Tennis Club">
+            </div>
+            
+            <div class="club-info">
+                <div class="club-header">
+                    <div class="club-title">MIRIBEL TENNIS CLUB</div>
+                    <div class="club-subtitle">Un pilier historique et dynamique</div>
+                </div>
+                
+                <p>
+                    Fondé en 1984, le Miribel Tennis Club est aujourd'hui l'un des clubs les plus importants 
+                    du département de l'Ain. Plus qu'un club, c'est un lieu de vie intergénérationnel.
+                </p>
+                
+                <p class="highlight" style="margin-top: 15px;">
+                    Le club en chiffres :
+                </p>
+                
+                <div class="stats-showcase">
+                    <div class="stat-card">
+                        <div class="stat-card-number">270</div>
+                        <div class="stat-card-label">Licenciés passionnés</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-number">14</div>
+                        <div class="stat-card-label">Équipes en compétition</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-number">817</div>
+                        <div class="stat-card-label">Abonnés réseaux sociaux</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-number">320</div>
+                        <div class="stat-card-label">Joueurs/an en tournois</div>
+                    </div>
+                </div>
+                
+                <ul style="margin-top: 15px;">
+                    <li>14 équipes engagées en compétition (7 masculines, 7 féminines)</li>
+                    <li>320 joueurs accueillis lors de nos tournois annuels (Mars et Septembre)</li>
+                </ul>
+                
+                <div class="achievements-section">
+                    <p class="highlight" style="margin-bottom: 12px;">
+                        Nos fiertés récentes :
+                    </p>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <div class="achievement-text">
+                            Accueil du 3ème tournoi national de paratennis
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <div class="achievement-text">
+                            Installation d'un éclairage LED haute performance en 2025
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <div class="achievement-text">
+                            Une école de tennis et padel labellisée avec des éducateurs diplômés
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- PAGE 4 : SOLUTIONS DE VISIBILITÉ -->
+    <div class="page">
+        <div class="page-content page-4">
+            <h1 class="section-title">VOS SOLUTIONS<br/>DE VISIBILITÉ</h1>
+            <p class="packs-intro">
+                Choisissez le pack qui correspond à vos objectifs de croissance.
+            </p>
+            
+            <div class="packs-container">
+                <!-- Pack Essentiel -->
+                <div class="pack">
+                    <div class="pack-header">
+                        <div class="pack-title">PACK ESSENTIEL</div>
+                        <div class="pack-price">1 400 € / an</div>
+                    </div>
+                    <p class="pack-subtitle">L'entrée dans le réseau</p>
+                    <ul>
+                        <li>Votre logo au Club House et sur nos supports événementiels (barnum)</li>
+                        <li>Présence sur notre site web et 2 publications dédiées sur nos réseaux sociaux</li>
+                        <li>Visibilité garantie lors de tous nos tournois annuels</li>
+                    </ul>
+                </div>
+                
+                <!-- Pack Performance -->
+                <div class="pack">
+                    <div class="pack-header">
+                        <div class="pack-title">PACK PERFORMANCE</div>
+                        <div class="pack-price">3 200 € / an</div>
+                    </div>
+                    <p class="pack-subtitle">Une présence terrain immanquable</p>
+                    <ul>
+                        <li><strong>Incontournable :</strong> Votre logo directement sur les filets ou les vitres des terrains</li>
+                        <li><strong>Digital :</strong> 4 publications réseaux sociaux + 1 portrait/interview de votre entreprise</li>
+                        <li><strong>Relationnel :</strong> Présence dans nos newsletters et invitations VIP aux finales</li>
+                    </ul>
+                </div>
+                
+                <!-- Pack Élite -->
+                <div class="pack">
+                    <div class="pack-header">
+                        <div class="pack-title">PACK ÉLITE</div>
+                        <div class="pack-price">6 000 € / an</div>
+                    </div>
+                    <p class="pack-subtitle">Devenez un partenaire majeur</p>
+                    <ul>
+                        <li><strong>Sur les joueurs :</strong> Votre logo sur les maillots officiels des équipes de compétition</li>
+                        <li><strong>Naming :</strong> Nommez un terrain à votre nom (visible sur l'app TenUp lors des réservations)</li>
+                        <li><strong>Impact :</strong> Stand dédié lors des événements et accès privilégié au réseau Padel Côtière</li>
+                    </ul>
+                </div>
+                
+                <!-- Pack Naming Exclusif -->
+                <div class="pack">
+                    <div class="pack-header">
+                        <div class="pack-title">PACK NAMING EXCLUSIF</div>
+                        <div class="pack-price">À partir de 8 500 €</div>
+                    </div>
+                    <p class="pack-subtitle">L'influence maximale</p>
+                    <ul>
+                        <li>Devenez le partenaire titre d'un tournoi majeur (Ex: "Le Tournoi [Votre Marque]")</li>
+                        <li>Engagement sur 3 ans avec 20% de remise incluse</li>
+                        <li>Priorité absolue sur tous les supports de communication et presse locale</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- PAGE 5 : MÉCÉNAT & RSE -->
+    <div class="page page-5">
+        <div class="page-content">
+            <div class="page-5-header">
+                <div class="page-5-content">
+                    <h1 class="section-title">MÉCÉNAT &<br/>ENGAGEMENT RSE</h1>
+                    <p class="highlight" style="text-align: left; font-size: 12.5pt; margin-bottom: 15px; color: #1e3a8a; font-weight: 700;">
+                        Soutenez avec sens, bénéficiez avec intelligence.
+                    </p>
+                </div>
+                <div class="page-5-image">
+                    <img src="images/img9.jpg" alt="Image décorative" class="decorative-image">
+                </div>
+            </div>
+            
+            <p>
+                Vous souhaitez soutenir nos projets sans contrepartie commerciale directe ? 
+                Le mécénat est la solution idéale pour votre politique RSE.
+            </p>
+            
+            <h2 class="subsection-title">
+                <svg class="subsection-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/>
+                </svg>
+                Les avantages fiscaux
+            </h2>
+            <p>
+                Bénéficiez d'une réduction d'impôt de <strong>60 %</strong> du montant de votre don 
+                (dans la limite de 0,5 % de votre CA ou 20 000 €). Une convention de mécénat 
+                et un reçu fiscal vous seront fournis.
+            </p>
+            
+            <h2 class="subsection-title">
+                Vos dons financent des projets à fort impact
+            </h2>
+            
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <div class="impact-title">Inclusion</div>
+                    <p>Développement du paratennis et sport-santé</p>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <div class="impact-title">Jeunesse</div>
+                    <p>Équipements pédagogiques pour l'école de Padel</p>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66C7.69 17 9.5 12 17 12V8z"/>
+                            <path d="M17 12c-4.42 0-7.5 2.69-9.24 6.04l1.82.78C11.5 16.5 13.97 14 17 14v-2z"/>
+                            <path d="M17 16c-1.68 0-3 .85-3.9 2.15l1.62 1.08c.45-.68 1.18-1.23 2.28-1.23V16z"/>
+                        </svg>
+                    </div>
+                    <div class="impact-title">Écologie</div>
+                    <p>Transition vers l'éclairage LED et gestion éco-responsable des sites</p>
+                </div>
+            </div>
+            
+            <div class="contact-section">
+                <p class="contact-title">
+                    <svg class="contact-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    NOUS CONTACTER
+                </p>
+                <p><strong>Padel Côtière</strong></p>
+                <p>Neyron • Miribel • Tramoyes</p>
+                <p style="margin-top: 15px; opacity: 0.9;">Contact à compléter</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
